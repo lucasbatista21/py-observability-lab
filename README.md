@@ -63,7 +63,7 @@ O ambiente é totalmente orquestrado via **Docker Compose**, contendo 5 serviço
 
 ### 1. Clonar o repositório
 ```bash
-git clone [https://github.com/SEU_USUARIO/py-observability-lab.git](https://github.com/SEU_USUARIO/py-observability-lab.git)
+git clone [https://github.com/lucasbatista21/py-observability-lab.git](https://github.com/lucasbatista21/py-observability-lab.git)
 cd py-observability-lab
 2. Subir a stack com Docker Compose
 Bash
@@ -80,4 +80,3 @@ Grafana: Adicionar a Data Source Zabbix apontando para http://zabbix-web:8080/ap
 
 🛡️ Licença
 Projeto desenvolvido para fins de estudo e portfólio prático de observabilidade.
-
